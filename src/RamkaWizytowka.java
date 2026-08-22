@@ -12,13 +12,13 @@ import java.awt.*;
 public class RamkaWizytowka {
     public static void main(String[] args) {
         JFrame frame = new JFrame("Kostiantyn Pivnyk - Wizytówka");
-        // Tworzenie obiektu okna JFrame z podanym tytułem (imię i nazwisko)
+        // Tworzenie obiektu okna JFrame z podanym tytułem
 
         frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
-        // Ustawienie domyślnej operacji po kliknięciu przycisku zamknięcia (zamknięcie aplikacji)
+        // Ustawienie domyślnej operacji po kliknięciu przycisku zamknięcia
 
         frame.setSize(600, 150);
-        // Ustawienie określonych wymiarów ramki (600x150 pikseli)
+        // Ustawienie określonych wymiarów ramki
 
 
         Color color = new Color(50, 100, 50);
@@ -26,11 +26,12 @@ public class RamkaWizytowka {
         // Ustawienie ciemnozielonego koloru tła za pomocą Content Pane i RGB
 
         frame.setLocationRelativeTo(null);
+        // Automatyczne pozycjonowanie okna dokładnie na środku ekranu
+
         frame.setResizable(true);
+        // Włączanie zmianę rozmiaru okna
 
         frame.setVisible(true);
         // Wyświetlenie ramki na ekranie
-
-
     }
 }
